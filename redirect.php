@@ -49,7 +49,9 @@ try {
         $params
     );
 } catch (Exception $e) {
-    error_log('Google Sheets Error: ' . $e->getMessage());
+    $msg = 'Google Sheets Error: ' . $e->getMessage();
+    error_log($msg);
+    die($msg);
 }
 // Google Sheets Code End
 
